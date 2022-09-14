@@ -18,3 +18,5 @@
 18. How many different simulations should we aim for? Which are the most important?
 19. Should we randomize tasks and room sizes and obstacles?
 
+Meeting Notes
+Testing Landing Mechanics
