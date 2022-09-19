@@ -9,9 +9,14 @@ Viable Obstacles:
 * hose roll carry = carry two hose rolls weighing 50lbs each down to cone and back (an additional 100lbs to the mill, if used)
 * hose carry = 45 lb hose over shoulder down to cones and back (less taxing than previous task)
 * fan carry = carrying 35 lb fan down to cone and back
+* low visibility environments (Maze) and having to locate a person
+* attic crawl = simulates crawling on rafter
+Maybe Category: 
+* limited space drill = firefighters must crawl through very tight openings and manipulate themselves and their gear through
 * entanglement drill = firefighters must crawl through entanglement prop (most viable in a large room environment and not a treadmill environment, unless the task is just to become untangled quickly)
-* low visibility environments and having to locate a person
 
-Research 
+* We could have them walk up 6 flights of stairs BEFORE we put them into VR, which is good to tire them out pre-course
+
+Brief Treadmill Research:
 * Crouched walking is viable on the treadmill for staying low to the ground with low visibility courses
 * Jumping is viable for the treadmill, going up stairs with a jump instead of the stepper machine?
