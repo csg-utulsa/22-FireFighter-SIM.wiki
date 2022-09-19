@@ -1,0 +1,2 @@
+Questions: 
+* What is our dedicated space going to be for this project? If we have a really large area to do the test then we wouldn't need to use a treadmill which poses its own challenges as far as crawling or dragging goes. With the dragging, if you're inexperienced with the feeling of the treadmill we're concerned it would feel as if you're constantly slipping or feeling like you're falling backwards, plus if you're not actively dragging a body across the ground or over your shoulder then it won't give the full sensation and pullback of really dragging someone.
