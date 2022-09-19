@@ -12,3 +12,5 @@ Viable Obstacles:
 * low visibility environments and having to locate a person
 
 Research 
+* Crouched walking is viable on the treadmill for staying low to the ground with low visibility courses
+* Jumping is viable for the treadmill, going up stairs with a jump instead of the stepper machine?
