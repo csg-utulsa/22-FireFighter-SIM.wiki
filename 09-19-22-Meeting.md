@@ -1,2 +1,12 @@
 Questions: 
 * What is our dedicated space going to be for this project? If we have a really large area to do the test then we wouldn't need to use a treadmill which poses its own challenges as far as crawling or dragging goes. With the dragging, if you're inexperienced with the feeling of the treadmill we're concerned it would feel as if you're constantly slipping or feeling like you're falling backwards, plus if you're not actively dragging a body across the ground or over your shoulder then it won't give the full sensation and pullback of really dragging someone.
+* What shoe size(s) would we be getting for the treadmill? Will we get a variety of sizes to fit a wider range of people? Should we try and find a mill that doesn't require specific shoes.
+* What is the weight limit for that mill? If someone is already close to the limit, and then tries to lift a heavy dummy over their head, will it end up breaking the machine?
+* Are there other budget-friendly treadmills that support crawling for a maze search? If not, I think it's possible to do a maze where you have to just crouch for better visibility.
+
+Viable Obstacles:
+* hose roll carry = carry two hose rolls weighing 50lbs each down to cone and back (an additional 100lbs to the mill, if used)
+* hose carry = 45 lb hose over shoulder down to cones and back (less taxing than previous task)
+* fan carry = carrying 35 lb fan down to cone and back
+* entanglement drill = firefighters must crawl through entanglement prop (most viable in a large room environment and not a treadmill environment, unless the task is just to become untangled quickly)
+* 
