@@ -9,4 +9,6 @@ Viable Obstacles:
 * hose carry = 45 lb hose over shoulder down to cones and back (less taxing than previous task)
 * fan carry = carrying 35 lb fan down to cone and back
 * entanglement drill = firefighters must crawl through entanglement prop (most viable in a large room environment and not a treadmill environment, unless the task is just to become untangled quickly)
-* 
+* low visibility environments and having to locate a person
+
+Research 
