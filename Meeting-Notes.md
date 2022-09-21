@@ -30,4 +30,4 @@ Role Allocations:
 * Kami & Ryan - Work on floor plans and prefabs for maze generation
 * Sam - Work on hand tracking project
 * Betzy - Work on volumetric fire and smoke
-* 
+* Josh and Aidan - Work on maze generation, and VR Physics
