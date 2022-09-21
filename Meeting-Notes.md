@@ -1,3 +1,5 @@
+# 09/19/22 Meeting
+
 Questions: 
 * What is our dedicated space going to be for this project? If we have a really large area to do the test then we wouldn't need to use a treadmill which poses its own challenges as far as crawling or dragging goes. With the dragging, if you're inexperienced with the feeling of the treadmill we're concerned it would feel as if you're constantly slipping or feeling like you're falling backwards, plus if you're not actively dragging a body across the ground or over your shoulder then it won't give the full sensation and pullback of really dragging someone.
 * Also, if we have a dedicated room, we can set up cable management in the ceiling to keep the cord from tanging up the user, OR we use an oculus, that also has hand tracking which might integrate the user more in the world than needing to hold two controllers.
@@ -20,3 +22,12 @@ Maybe Category:
 Brief Treadmill Research:
 * Crouched walking is viable on the treadmill for staying low to the ground with low visibility courses
 * Jumping is viable for the treadmill, going up stairs with a jump instead of the stepper machine?
+
+
+# 09/21/22 Meeting
+
+Role Allocations:
+* Kami & Ryan - Work on floor plans and prefabs for maze generation
+* Sam - Work on hand tracking project
+* Betzy - Work on volumetric fire and smoke
+* 
