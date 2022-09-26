@@ -4,8 +4,15 @@ Mood/Reference Board -- Canva
 VR Haptic Gloves -- Lucas VRTech
 * https://hackaday.io/project/178243/gallery#647cdd091abd1c9e16704b2d83f49dcd
 
-VR Hand Tracking -- Possible tutorial
+VR Unity Assets
+* https://www.youtube.com/watch?v=1paWt-YgJSI
+
+VR Hand Tracking -- Possible tutorial (HAS TO BE ACTION BASED NOT DEVICE BASED)
 * https://www.youtube.com/watch?v=0RW9BdVXZio
+* https://www.youtube.com/watch?v=DxKWq7z4Xao
+* https://www.youtube.com/watch?v=vE5HyD9tnSs
+* https://www.youtube.com/watch?v=8PCNNro7Rt0
+* https://www.youtube.com/watch?v=qQqNQ4y-cU8
 
 Stylized Fire
 * https://www.youtube.com/watch?v=XQlFokCzU6M
