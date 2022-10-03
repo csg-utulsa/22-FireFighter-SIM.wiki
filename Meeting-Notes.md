@@ -31,3 +31,18 @@ Role Allocations:
 * Sam - Work on hand tracking project
 * Betzy - Work on volumetric fire and smoke
 * Josh and Aidan - Work on maze generation, and VR Physics
+
+# 10/03/22 Meeting
+
+What is finished:
+* second and third floors of the demo area
+* hand tracking in sample project
+* props being created
+
+What is in process:
+* maze generation -- Needs models to generate, player cannot move/navigate
+* Hand tracking to OUR demo
+* First floor of demo area and some event planning
+* UI for player -- Something to tell them what task/event they're trying to complete
+* More props needed
+* Create a premade maze as a failsafe
