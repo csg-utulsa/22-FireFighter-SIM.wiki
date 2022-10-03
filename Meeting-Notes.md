@@ -46,3 +46,9 @@ What is in process:
 * UI for player -- Something to tell them what task/event they're trying to complete
 * More props needed
 * Create a premade maze as a failsafe
+
+What tasks we want to implement before end of sprint:
+* 3 simple tasks for our first demo
+* 3D Sound based tasks, like search and rescue
+* Pole breaching task
+* 
