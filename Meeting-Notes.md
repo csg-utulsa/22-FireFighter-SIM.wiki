@@ -51,4 +51,4 @@ What tasks we want to implement before end of sprint:
 * 3 simple tasks for our first demo
 * 3D Sound based tasks, like search and rescue
 * Pole breaching task
-* 
+* Limited space task/attic crawl task
