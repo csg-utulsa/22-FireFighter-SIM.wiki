@@ -1,6 +1,6 @@
 # Game Overview
 * **Title:**
-* **Platform:**
+* **Platform:** VR Headsets and PC
 * **Genre:** Educational 
 * **Rating:** Everyone
 * **Target Market:**
