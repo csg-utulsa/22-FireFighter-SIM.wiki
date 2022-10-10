@@ -9,7 +9,7 @@
 ### Simulation Vision 
 ### X-statement
 
-# Game Features (use bullets)
+# Game Features
 ## Unique Selling Point
 ## Other Key Features
 
