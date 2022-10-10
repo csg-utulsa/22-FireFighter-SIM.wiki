@@ -1,9 +1,9 @@
 # Game Overview
-* **Title:**
+* **Title:** FireFighter SIM
 * **Platform:** VR Headsets and PC
 * **Genre:** Educational 
 * **Rating:** Everyone
-* **Target Market:**
+* **Target Market:** People interested in the firefighting profession
 
 ## High Concept
 ### Simulation Vision 
