@@ -2,7 +2,7 @@
 * **Title:**
 * **Platform:**
 * **Genre:** Educational 
-* **Rating:**
+* **Rating:** Everyone
 * **Target Market:**
 
 ## High Concept
