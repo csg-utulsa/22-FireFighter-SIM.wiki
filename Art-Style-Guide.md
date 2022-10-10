@@ -9,8 +9,8 @@ _Provide examples of style/tone in various media and Cite all sources_
 
 # Environments
 ## Visual Target
-https://www.canva.com/design/DAFMCN2F414/DyWLviA8iTpbxRPqH_ulrw/edit?utm_content=DAFMCN2F414&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton 
 ## Mood boards
+Canva Link: https://www.canva.com/design/DAFMCN2F414/DyWLviA8iTpbxRPqH_ulrw/edit?utm_content=DAFMCN2F414&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
 ## Environment Locations
 # Environment Asset List
 | Item  | File Name | Use | Description | Visual Description | Scale | Credit |
