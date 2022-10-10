@@ -2,3 +2,5 @@
 Date/Version
 
 [[Concept Document]]
+[[Art Style Guide]]
+[[Technical Document]]
