@@ -3,11 +3,11 @@ _Define the style/tone of the game_
 ## Research References
 _Provide examples of style/tone in various media and Cite all sources_
 
-# Main Characters *
+# Main Characters
 ## Player character
 ## Non-Player character(s)
 
-# Environments**
+# Environments
 ## Visual Target 
 ## Mood boards
 ## Environment Locations
