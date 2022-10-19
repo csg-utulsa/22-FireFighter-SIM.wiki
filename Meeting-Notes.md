@@ -52,3 +52,16 @@ What tasks we want to implement before end of sprint:
 * 3D Sound based tasks, like search and rescue
 * Pole breaching task
 * Limited space task/attic crawl task
+
+# 10/19/22 Sprint Review
+
+MVP For Sprint 2
+
+What is the objective for the Tower Scene?
+
+* What Drills should be implemented?
+* * Forcible entry through a door
+* * 
+
+
+What is the objective for Sprint 2?
