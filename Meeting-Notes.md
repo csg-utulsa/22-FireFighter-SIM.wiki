@@ -59,18 +59,31 @@ MVP For Sprint 2
 
 ## What is the objective for the Tower Scene?
 
-* What Drills should be implemented?
+* What Drills should/could be implemented?
   * Forcible entry through a door
     * Would need the remote and the force of the remote
     * Door shatters as force is reached
   * Use physics and inverse kinematics on a hose to do a hose pull task and keep it untangled
+  * Search and rescue
+    * For drill tower we should change the smoke density the higher up you travel
+    * Model for a downed Firefighter
+    * Include a timer, how long does it take someone in a smoking building to asphyxiate? Did you save them?
+    * 3D audio needed
+    * Randomized spawn location for both player and victim on load in
+    * Video game scale, things should be 1.5 times larger in game than real life
+    * Better outside environment, make it look like Tulsa? Recreate the Tulsa fire tower?
+    * GET A FLOOR PLAN OF THIS DRILL TOWER
+    * Ambient audio needs to be added, roaring of fire, building shifting, radio noise etc.
 
 
 ## What is the objective for Sprint 2?
 
+* Create a product video, showing parts of the project.
+  * Show off the work that we've done SO FAR, the building, VR interactions, fire progress, smoke progress, scene progress
 
 
 What are some other things to think of?
 * VR Haptic glove creating and coding
 * Play it safe and JUST do a search and rescue?
 * Even if something doesn't feel like the real world, there will always be limitations to VR, the experience and visuals would be enough to introduce the scene to new users and non-firefighters
+* How does fire move? How do different burning materials change the smoke color?
