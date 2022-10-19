@@ -57,11 +57,20 @@ What tasks we want to implement before end of sprint:
 
 MVP For Sprint 2
 
-What is the objective for the Tower Scene?
+## What is the objective for the Tower Scene?
 
 * What Drills should be implemented?
-** Forcible entry through a door
-** 
+  * Forcible entry through a door
+    * Would need the remote and the force of the remote
+    * Door shatters as force is reached
+  * Use physics and inverse kinematics on a hose to do a hose pull task and keep it untangled
 
 
-What is the objective for Sprint 2?
+## What is the objective for Sprint 2?
+
+
+
+What are some other things to think of?
+* VR Haptic glove creating and coding
+* Play it safe and JUST do a search and rescue?
+* Even if something doesn't feel like the real world, there will always be limitations to VR, the experience and visuals would be enough to introduce the scene to new users and non-firefighters
