@@ -88,3 +88,4 @@ What are some other things to think of?
 * Even if something doesn't feel like the real world, there will always be limitations to VR, the experience and visuals would be enough to introduce the scene to new users and non-firefighters
 * How does fire move? How do different burning materials change the smoke color?
 * Temperature control in a VR haptic vest?
+* Save Goldie instead of save firefighter?
