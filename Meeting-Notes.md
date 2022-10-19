@@ -60,7 +60,7 @@ MVP For Sprint 2
 What is the objective for the Tower Scene?
 
 * What Drills should be implemented?
-* * Forcible entry through a door
+ * Forcible entry through a door
 * * 
 
 
