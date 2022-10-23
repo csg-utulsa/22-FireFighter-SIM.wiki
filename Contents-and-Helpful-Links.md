@@ -32,3 +32,6 @@ Explosion
 Simulating Weight in VR 
 * https://medium.com/@Breel.co/simulating-weight-in-vr-d161e87990b
 * https://www.frontiersin.org/articles/10.3389/frvir.2021.754511/full
+
+Tulsa Drill Tower Floor Descriptions
+* https://www.cityoftulsa.org/government/departments/fire/safety-training-center/facility-features/
