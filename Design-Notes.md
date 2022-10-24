@@ -1,6 +1,13 @@
-Tower Dimensions: 7m x 8m x 18m
+Tower Floor Info: https://www.cityoftulsa.org/government/departments/fire/safety-training-center/facility-features/
 
 Make stairs a meter wide and also make the opening for the stairs smaller
 step height shorter. Why are they falling through
 
-[ArcViz Model Set](https://assetstore.unity.com/packages/3d/environments/urban/devden-archviz-vol-1-scotland-urp-204933)
+Tower Reference Picture: https://www.wallacesc.com/wp-content/uploads/2016/08/FSTC-5.jpg
+
+Aerial View: http://www.wallacesc.com/wp-content/uploads/2016/08/FSTC-Aerial.jpg
+
+3 Additional structures around the tower:
+* Long building that has the garages 70 meters x 25 meters x 8 meters
+* Boxcars
+* Medium building
