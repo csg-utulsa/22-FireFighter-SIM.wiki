@@ -15,10 +15,11 @@ Canva Link: https://www.canva.com/design/DAFMCN2F414/DyWLviA8iTpbxRPqH_ulrw/edit
 # Environment Asset List
 | Item  | File Name | Use | Description | Visual Description | Scale | Credit |
 |:-----:|:---------:|-----|-------------|--------------------|-------|--------|
-|       |           |     |             |                    |       |        |
-|       |           |     |             |                    |       |        |
-|       |           |     |             |                    |       |        |
-|       |           |     |             |                    |       |        |
+| Cone  | Cone.fbx  | Prop   |   Trffic Cone          |       Orange traffic cone with white stripes             |   1    |     Ryan   |
+|   Fan    |     Fan.fbx      |  Prop   |      Red Fan       |         Red colorerd box fan           |    1   |    Ryan    |
+|   Firefighter    |     FireFighter.fbx      |  Prop/NPC   |      Firefighter       |        Firefighter with suit and hat/helme   |    1   |     Ryan |
+|    Hose   |     hose.fbx      |  Prop   | Firefighting hose    | Rolled up hose       |   1    |    Betzaida    |
+| Breach Pole| BreachPole.fbx|Prop|Hole for poking the fire|Pole with spiked end and hook|1| Ryan|
 
 
 # UX Design
