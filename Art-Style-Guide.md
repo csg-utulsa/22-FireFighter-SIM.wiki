@@ -20,6 +20,7 @@ Canva Link: https://www.canva.com/design/DAFMCN2F414/DyWLviA8iTpbxRPqH_ulrw/edit
 |   Firefighter    |     FireFighter.fbx      |  Prop/NPC   |      Firefighter       |        Firefighter with suit and hat/helme   |    1   |     Ryan |
 |    Hose   |     hose.fbx      |  Prop   | Firefighting hose    | Rolled up hose       |   1    |    Betzaida    |
 | Breach Pole| BreachPole.fbx|Prop|Hole for poking the fire|Pole with spiked end and hook|1| Ryan|
+|Fire Drill Tower| Drill Tower 2.0 | Structure for practicing exercises| Building | 6 Story Brick Building | 1 | Kami
 
 
 # UX Design
