@@ -21,6 +21,7 @@ Canva Link: https://www.canva.com/design/DAFMCN2F414/DyWLviA8iTpbxRPqH_ulrw/edit
 |    Hose   |     hose.fbx      |  Prop   | Firefighting hose    | Rolled up hose       |   1    |    Betzaida    |
 | Breach Pole| BreachPole.fbx|Prop|Hole for poking the fire|Pole with spiked end and hook|1| Ryan|
 |Fire Drill Tower| Drill Tower 2.0 | Structure for practicing exercises| Building | 6 Story Brick Building | 1 | Kami
+|Garage Building| LargeGarageBuilding1.0 | Dummy building for environment| Building | 1 Story with multiple garage doors | 1 | Kami
 | Axe | axeModel.fbx | Prop | axe for firefighter | Axe | 1 | Betzaida
 
 
