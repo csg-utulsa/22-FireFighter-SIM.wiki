@@ -35,3 +35,11 @@ Simulating Weight in VR
 
 Tulsa Drill Tower Floor Descriptions
 * https://www.cityoftulsa.org/government/departments/fire/safety-training-center/facility-features/
+
+Furniture Downloads
+* https://sketchfab.com/3d-models/dirty-furniture-d238a8fb81304c83b8bb838643eb5da5
+* https://sketchfab.com/3d-models/old-cupboard-5e4cc0f33e584e4791a0b66537ad1a9b
+* https://sketchfab.com/3d-models/dusty-old-bookshelf-free-6c5ac2547db34c3c81b2e4808b000386
+* https://sketchfab.com/3d-models/modern-furniture-pack-11bd2dcb9ec14142bc92968c2a85c029
+* https://sketchfab.com/3d-models/modern-furniture-4bc3e9f3bd8d404ba130aa58323ba9bb
+
