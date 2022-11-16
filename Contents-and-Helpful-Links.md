@@ -43,3 +43,5 @@ Furniture Downloads
 * https://sketchfab.com/3d-models/modern-furniture-pack-11bd2dcb9ec14142bc92968c2a85c029
 * https://sketchfab.com/3d-models/modern-furniture-4bc3e9f3bd8d404ba130aa58323ba9bb
 
+Shipping container: https://sketchfab.com/3d-models/shipping-container-7671b3e8ec374e2db75823f35384c275
+
