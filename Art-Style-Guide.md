@@ -24,6 +24,10 @@ Canva Link: https://www.canva.com/design/DAFMCN2F414/DyWLviA8iTpbxRPqH_ulrw/edit
 |Garage Building| LargeGarageBuilding1.0 | Dummy building for environment| Building | 1 Story with multiple garage doors | 1 | Kami
 | Axe | axeModel.fbx | Prop | axe for firefighter | Axe | 1 | Betzaida
 
+#Sound Assets
+| Item  | File Name | Use | Description |  Credit |
+|:-----:|:---------:|-----|-------------|--------|
+| Pass fx| pass-alarm.mp3 | Attached to firefighter | Pass alarm beeping | https://freesound.org/people/IndianaParkWars/sounds/368563/| 
 
 # UX Design
 ## Overview of UX Design
