@@ -24,7 +24,7 @@ Canva Link: https://www.canva.com/design/DAFMCN2F414/DyWLviA8iTpbxRPqH_ulrw/edit
 |Garage Building| LargeGarageBuilding1.0 | Dummy building for environment| Building | 1 Story with multiple garage doors | 1 | Kami
 | Axe | axeModel.fbx | Prop | axe for firefighter | Axe | 1 | Betzaida
 | Barrel | Barrel.obj | Prop | Prop to populate scene | Green Barrel | 1 | Samantha
-| WoodPallet | WoodPallet.obj | Prop | Prop to populate scene | Wooden pallet prop | 1 | Samantha
+| Wood Pallet | WoodPallet.obj | Prop | Prop to populate scene | Wooden pallet prop | 1 | Samantha
 
 #Sound Assets
 | Item  | File Name | Use | Description |  Credit |
