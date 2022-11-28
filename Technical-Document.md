@@ -14,5 +14,21 @@ _Manages the creation of new potential spawnpoints for player, hazard, and rescu
 
 **Troubleshooting:** If you receive runtime errors following the deletion of existing RG_Spawnpoint objects, I advise hitting the "Autosort Spawnpoints" button in the RG_Spawns Inspector panel. As far as I am aware, there are no callbacks available for me to automate this following the deletion of an object within the editor, so unfortunately, if you delete a RG_Spawnpoint after it has been autosorted into its respective list in RG_Spawns, you must manually tell it to autosort again to remove the empty spawn list entry.
 
+
 ### - RG_Spawnpoint -
-_A storage class that contains data used to spawn one of the three SpawnTypes available to the RG functions. Does nothing unless a properly setup RG_Spawns object also exists._
+_A storage class that contains data used to spawn one of the three SpawnTypes available to the RG functions. Does nothing unless a properly set-up RG_Spawns object also exists._
+
+
+
+### - RescueEntity -
+_The class used to designate a "Rescueable Entity", i.e. the objects required to be collected in order to successfully complete the game. Contains code to destroy itself and decrement the rescue-remaining counter upon player collision, but that's about it._
+
+
+### - Mathext -
+_Contains functions to extend existing math function capability. Currently includes "Wrap()", which acts like Mathf.Clamp but pushes a number back to the minimum if it goes over the maximum (think the screen borders on Mario Bros arcade or something), and "IsWholeNumber()", which should be self explanatory._
+
+
+### - GameManager -
+_An absolute leviathan of a class that controls the game and whatnot. I would tell you how to call the functions in it, but the scoping of the static vs public functions and whatnot make me about as unsure as you probably are, even though I was the one who wrote it. Just try to interact with it as little as possible is my advice; seeing as how UI_Manager actually tackles the callbacks to change game state for win conditions (don't ask me why, because I honestly cannot recall), I suggest changing win conditions within that class instead and only venture into GameManager if you need to change loss conditions or alter the StartGame or GameOver functionality._
+
+**Troubleshooting:** If you get a runtime error on start, nine times out of ten it's going to be this bucket of bolts. Make sure all the UI objects listed in its Start event exist in the scene (and are named properly), and you should be good to go.
