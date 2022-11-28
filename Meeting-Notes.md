@@ -101,9 +101,15 @@ Axe was working at some point. Keep making changes in playmode and then they dis
 Firefighter could be laying down instead of T posing
 Change fire spawning, add more fire prefabs
 
-Survey Questions for Playtesters
+## Survey Questions for Playtesters
 * How immersed did you feel in the environment, how fluid was the movement and controls in the game?
 * Was the game level an accurate size? Did you feel it was too large or too small? How engaging was the environment and level design?
 * Overall quality of the graphics and assets?
 
-Debrief
+## Debrief
+Poster is a good idea. Get some screengrabs from the game and add other clip art visuals. Have the QR code for the github on the poster.
+
+Poster can be a mix of visuals and explanation.
+highlight the goal of the project, and important features on the poster.
+Showcase that we were in collaboration with the firefighter team in Tulsa.
+20in x 30in
