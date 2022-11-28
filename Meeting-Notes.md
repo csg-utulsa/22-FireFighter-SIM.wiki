@@ -89,3 +89,21 @@ What are some other things to think of?
 * How does fire move? How do different burning materials change the smoke color?
 * Temperature control in a VR haptic vest?
 * Save Goldie instead of save firefighter?
+
+## Meeting 11/28/22
+
+### About Friday presentation
+Some feedback about visibility, adding a vignette on the screen to lower some visibility.
+Figure out volumetric fog for the building so that you can see outside, but low vis inside the building. Better than the prefab fog in Unity.
+
+Issues with some colliders, only some walls were having issues, every other surface was fine. Check all wall prefabs for colliders in Unity.
+Axe was working at some point. Keep making changes in playmode and then they disappear when ending mode
+Firefighter could be laying down instead of T posing
+Change fire spawning, add more fire prefabs
+
+Survey Questions for Playtesters
+* How immersed did you feel in the environment, how fluid was the movement and controls in the game?
+* Was the game level an accurate size? Did you feel it was too large or too small? How engaging was the environment and level design?
+* Overall quality of the graphics and assets?
+
+Debrief
