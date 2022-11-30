@@ -24,11 +24,25 @@ _A storage class that contains data used to spawn one of the three SpawnTypes av
 _The class used to designate a "Rescueable Entity", i.e. the objects required to be collected in order to successfully complete the game. Contains code to destroy itself and decrement the rescue-remaining counter upon player collision, but that's about it._
 
 
+### - GameManager -
+_An absolute leviathan of a class that controls the game and whatnot. It's probably best to mess with it as little as possible given how confusing a lot of the static vs public stuff inside it is. After all, seeing as how UIManager actually tackles the callbacks to change game state for win conditions (don't ask me why, because I honestly cannot recall), I suggest changing win conditions within that class instead and only venture into GameManager if you need to change loss conditions or alter the StartGame or GameOver functionality._
+
+**Setup:** Attach to an empty game object and alter the time property however you see fit.
+
+**Troubleshooting:** If you get a runtime error on start, nine times out of ten it's going to be this bucket of bolts. Make sure all the UI objects listed in its Start event exist in the scene (and are named properly), and you should be good to go.
+
+
+### - UIManager -
+_Handles updating the UI counters whenever a call is made to its "UpdateUI()" function (recommend doing that whenever you change a tracked value within GameManager or the like)._
+
+**Setup:** Attach to an empty game object and select the relevant UI text objects for each field in its inspector.
+
+**Troubleshooting:** If you start getting runtime errors after setup, it's probably because you haven't plugged in the required UI text objects within its inspector window.
+
+
 ### - Mathext -
 _Contains functions to extend existing math function capability. Currently includes "Wrap()", which acts like Mathf.Clamp but pushes a number back to the minimum if it goes over the maximum (think the screen borders on Mario Bros arcade or something), and "IsWholeNumber()", which should be self explanatory._
 
 
-### - GameManager -
-_An absolute leviathan of a class that controls the game and whatnot. I would tell you how to call the functions in it, but the scoping of the static vs public functions and whatnot make me about as unsure as you probably are, even though I was the one who wrote it. Just try to interact with it as little as possible is my advice; seeing as how UI_Manager actually tackles the callbacks to change game state for win conditions (don't ask me why, because I honestly cannot recall), I suggest changing win conditions within that class instead and only venture into GameManager if you need to change loss conditions or alter the StartGame or GameOver functionality._
-
-**Troubleshooting:** If you get a runtime error on start, nine times out of ten it's going to be this bucket of bolts. Make sure all the UI objects listed in its Start event exist in the scene (and are named properly), and you should be good to go.
+### - Stringext -
+_Contains functions to extend string function capability. Currently includes "NumberPad()", which alter a string representation of a number to contain the required number of significant digits (useful for timers or retro-styled score counters), and "StringIsSpecialCharacter()", which indicates whether a given letter string is an alphanumeric character._
