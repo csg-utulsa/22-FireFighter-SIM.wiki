@@ -1,6 +1,6 @@
 # Overview
 
-
+This document contains a brief overview of various classes and functions written for this project, as well as some setup and troubleshooting information where relevant.
 
 
 # Classes
@@ -74,4 +74,4 @@
 
 
 > ### UI_Typewritter
-> _Procedurally types a given string using the provided inspector properties. Can be told to remain upon finishing, or to autofade._
+> _Procedurally types a given string using the provided inspector properties. Can be told to remain stationary upon finishing, or to autofade._
