@@ -41,6 +41,11 @@
 > **Troubleshooting:** If you start getting runtime errors after setup, it's probably because you haven't plugged in the required UI text objects within its inspector window.
 
 
+> ### CanvasController
+> _Files my taxes. No, it actually just controls the canvas. How remarkable! Moves UI elements so that they are always drawn exclusively on the nearest canvas to the player. A very odd implementation, but the alternative was rewritting GameManager to allow for multiple canvases and take the performance hit, so magical teleporting UI won out.
+> **Setup:** Place onto an empty gameobject and place all potential recipient canvases as children. It is recommended to have UI elements only present in one of these child canvases (ideally the first one in the hierarchy) and the rest empty.
+
+
 ## Helper Classes
 > ### Mathext
 > _Contains functions to extend existing math function capability. Currently includes "Wrap()", which acts like Mathf.Clamp but pushes a number back to the minimum if it goes over the maximum (think the screen borders on Mario Bros arcade or something), and "IsWholeNumber()", which should be self explanatory._
@@ -49,5 +54,15 @@
 > ### Stringext
 > _Contains functions to extend string function capability. Currently includes "NumberPad()", which alter a string representation of a number to contain the required number of significant digits (useful for timers or retro-styled score counters), and "StringIsSpecialCharacter()", which indicates whether a given letter string is an alphanumeric character._
 
+
 ## Unused
-###
+> ### LayoutRandomizer
+> _Creates a maze with a random layout from a list of room variants and various arguments. For more information on how to setup, check out the scene titled "TestScene" within the Assets/Scenes folder, because I can't quite recall exactly how it worked at this point._
+
+
+> ### RoomData
+> _For use with LayoutRandomizer. Contains information about rooms created by the maze generation system._
+
+
+> ### WalkTest
+> _Allows for keyboard input in moving the player. Used to function properly, but does not any more for some indiscernible reason._
