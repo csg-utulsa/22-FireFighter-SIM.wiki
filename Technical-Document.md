@@ -42,7 +42,7 @@ This document contains a brief overview of various classes and functions written
 
 
 > ### CanvasController
-> _Files my taxes. No, it actually just controls the canvas. How remarkable. Moves UI elements so that they are always drawn exclusively on the nearest canvas to the player. A very odd implementation, but magical teleporting UI won out._
+> _Files my taxes. No, it actually just controls the canvas. How remarkable. Moves UI elements so that they are always drawn exclusively on the nearest canvas to the player. An odd implementation, but magical teleporting UI won out._
 
 > **Setup:** Place onto an empty gameobject and place all potential recipient canvases as children. It is recommended to have UI elements only present in one of these child canvases (ideally the first one in the hierarchy) and leave the rest empty.
 
