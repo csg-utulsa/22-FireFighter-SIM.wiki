@@ -1,6 +1,6 @@
 # Overview
 
-This document contains a brief overview of various classes and functions written for this project, as well as some setup and troubleshooting information where relevant.
+This document contains a brief overview of various classes and functions written for this project and some setup/troubleshooting information where relevant.
 
 
 # Classes
