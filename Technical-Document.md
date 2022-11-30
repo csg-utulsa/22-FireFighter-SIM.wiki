@@ -26,7 +26,7 @@ This document contains a brief overview of various classes and functions written
 
 ## Game State
 > ### GameManager
-> _An absolute leviathan of a class that controls the game and whatnot. It's probably best to mess with it as little as possible given how confusing a lot of the static vs public stuff inside it is. After all, seeing as how UIManager actually tackles the callbacks to change game state for win conditions (don't ask me why, because I honestly cannot recall), I suggest changing win conditions within that class instead and only venture into GameManager if you need to change loss conditions or alter the StartGame or GameOver functionality._
+> _An absolute leviathan of a class that controls the game and whatnot. It's probably best to mess with it as little as possible given how confusing a lot of the static vs public stuff inside it is. After all, seeing as how UIManager actually tackles the callbacks to change game state for win conditions, I suggest changing win conditions within that class instead and only venture into GameManager if you need to change loss conditions or alter the StartGame or GameOver functionality._
 
 > **Setup:** Attach to an empty game object and alter the time property however you see fit.
 
