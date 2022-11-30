@@ -42,7 +42,7 @@
 
 
 > ### CanvasController
-> _Files my taxes. No, it actually just controls the canvas. How remarkable! Moves UI elements so that they are always drawn exclusively on the nearest canvas to the player. A very odd implementation, but the alternative was rewritting GameManager to allow for multiple canvases and take the performance hit, so magical teleporting UI won out.
+> _Files my taxes. No, it actually just controls the canvas. How remarkable! Moves UI elements so that they are always drawn exclusively on the nearest canvas to the player. A very odd implementation, but the alternative was rewritting GameManager to allow for multiple canvases and take the performance hit, so magical teleporting UI won out._
 > **Setup:** Place onto an empty gameobject and place all potential recipient canvases as children. It is recommended to have UI elements only present in one of these child canvases (ideally the first one in the hierarchy) and the rest empty.
 
 
@@ -57,7 +57,7 @@
 
 ## Unused
 > ### LayoutRandomizer
-> _Creates a maze with a random layout from a list of room variants and various arguments. For more information on how to setup, check out the scene titled "TestScene" within the Assets/Scenes folder, because I can't quite recall exactly how it worked at this point._
+> _Creates a maze with a random layout from a list of room variants and various arguments. For more information on how to set up, check out the scene titled "TestScene" within the Assets/Scenes folder, because I can't quite recall exactly how it worked at this point._
 
 
 > ### RoomData
@@ -66,3 +66,11 @@
 
 > ### WalkTest
 > _Allows for keyboard input in moving the player. Used to function properly, but does not any more for some indiscernible reason._
+
+
+> ### UI_Pulse
+> _Lerps between a set of colors over a given amount of time._
+
+
+> ### UI_Typewritter
+> _Procedurally types a given string using the provided inspector properties. Can be told to remain upon finishing, or to autofade._
