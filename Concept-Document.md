@@ -42,11 +42,11 @@ In this virtual reality simulation, players are able to experience close-to-real
 
 # Platform requirements and Tools
 
-Requirements:
+**Requirements:**
 * VR Headset
 * Computer
 
-Specific Tools:
+**Specific Tools:**
 * Unity
 * Blender/3DS Max
 * Visual Studio
