@@ -75,9 +75,9 @@ You play the role of a fresh recruit who has made strides to join the firefighti
 
 # Project Summary
 ## Game Team
-* Andrew Nguyen: Concept Artist, Modeler
-* Betzaida Ortiz Rivas: Particle Artist, Modeler
-* Ryan Circelli: Programmer, Modeler
+* [Andrew Nguyen](https://github.com/Barking-Owl): Concept Artist, Modeler
+* [Betzaida Ortiz Rivas](https://github.com/beo8538): Particle Artist, Modeler
+* [Ryan Circelli](https://github.com/rhino2199): Programmer, Modeler
 * [Kami Jurenka](https://github.com/kjjurenka): Artist, Modeler
 
 ## Production Schedule
