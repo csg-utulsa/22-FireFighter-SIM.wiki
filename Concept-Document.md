@@ -67,7 +67,7 @@ The player is also expected to fulfill these objectives under a time limit, and 
 # Game Synopsis (Premise)
 ## Story setting
 
-The story is in a contemporary setting, starting on the menu at the player's home before then moving to the training grounds of a firefighter. 
+The story is in a contemporary setting, starting on the menu screen with a "Wanted: Firefighter" flyer, before then moving to the training grounds of a firefighter. 
 
 ## Player’s Role
 
@@ -76,14 +76,14 @@ You play the role of a fresh recruit who has made strides to join the firefighti
 # Project Summary
 ## Game Team
 * [Andrew Nguyen](https://github.com/Barking-Owl): Concept Artist, Modeler
-* [Betzaida Ortiz Rivas](https://github.com/beo8538): Particle Artist, Modeler
+* [Betzaida Ortiz Rivas](https://github.com/beo8538): VFX/Particle Artist, Modeler
 * [Ryan Circelli](https://github.com/rhino2199): Programmer, Modeler
 * [Kami Jurenka](https://github.com/kjjurenka): Artist, Modeler
 
 ## Production Schedule
 We are developing this game over the span of 10 weeks. After finishing the concept document, by the end of this month we will also finish an art style guide as well as a storyboard to help get a sense of the final game. Over the next few months, we have planned out these steps before the release of the final game:
 
-1. Virtual Reality and Game Mechanics. We will also greybox a level for the player to move around in.
+1. Virtual Reality and Game Mechanics. We will also Greybox a level for the player to move around in.
 2. Modeling and level design. During this step there will also be texturing as well as character design/concept art. 
 3. Level assembly, putting together the final steps before polishing.
 4. Ironing out anything that still needs polish. 
@@ -92,4 +92,4 @@ All throughout, there will be testing as well as time put towards documentation 
 
 ## Budget
 
-If this were a project undertaken by a more independent game studio, we anticipate that with a 10,000 dollar salary per employee per month with a team of four, that would necessitate 40,000 dollars per month for each member of the team. Over the span of roughly three months, that is 120,000 on the salary of each employee alone. Combined with other expenses and we projected a required budget of up to 200,000 dollars for the game's tutorial and level alone.
+If this were a project undertaken by a more independent game studio, we anticipate that with a 10,000 dollar salary per employee per month with a team of four, that would necessitate 40,000 dollars per month for each member of the team. Over the span of roughly three months, that is 120,000 on the salary of each employee alone. Combined with other expenses and we projected a required budget of up to 200,000 dollars for the game's tutorial and first level alone.
