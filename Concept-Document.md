@@ -16,13 +16,13 @@ There are not a lot of career firefighters, roughly 142,000 are currently employ
 
 ### Risk Analysis
 
-Strengths: As all of our team is proficient with front-end work such as modeling and art, much effort can be put into making the game aesthetically pleasing, putting work into the UI, the character designs, models, and textures. 
+**Strengths:** As all of our team is proficient with front-end work such as modeling and art, much effort can be put into making the game aesthetically pleasing, putting work into the UI, the character designs, models, and textures. 
 
-Weaknesses: As much of the team specializes in front-end, there will be a shortcoming in terms of the game's potential on the back-end side. The team is also small with only four people, with a short turnaround to create a working game, and there are limited resources and budget.
+**Weaknesses:** As much of the team specializes in front-end, there will be a shortcoming in terms of the game's potential on the back-end side. The team is also small with only four people, with a short turnaround to create a working game, and there are limited resources and budget.
 
-Opportunities: Firefighting games are niche and there are few to go around - let alone ones with VR in mind. Not only could this be used for recruiting prospective firefighters it can get a more casual audience interested in the career.
+**Opportunities:** Firefighting games are niche and there are few to go around - let alone ones with VR in mind. Not only could this be used for recruiting prospective firefighters it can get a more casual audience interested in the career.
 
-Threats: Members of our team can get sick and there will always be hardware and software issues to keep in mind. Some of our team lacks a VR headset to test the game with at home.
+**Threats:** Members of our team can get sick and there will always be hardware and software issues to keep in mind. Some of our team lacks a VR headset to test the game with at home.
 
 ## High Concept
 ### Game Vision 
@@ -61,9 +61,8 @@ The player is expected to fulfill obligations of a firefighter both in training 
 * Putting out fires.
 * Traveling through indirect avenues, such as ladders, vents, and through ceilings.
 * Breaching doors.
-* VR gameplay
 
-The player is also expected to fulfill these objectives under a time limit.
+The player is also expected to fulfill these objectives under a time limit, and the game will be primarily one played in Virtual Reality.
 
 # Game Synopsis (Premise)
 ## Story setting
@@ -82,3 +81,15 @@ You play the role of a fresh recruit who has made strides to join the firefighti
 * Kami Jurenka: Artist, Modeler
 
 ## Production Schedule
+We are developing this game over the span of 10 weeks. After finishing the concept document, by the end of this month we will also finish an art style guide as well as a storyboard to help get a sense of the final game. Over the next few months, we have planned out these steps before the release of the final game:
+
+1. Virtual Reality and Game Mechanics. We will also greybox a level for the player to move around in.
+2. Modeling and level design. During this step there will also be texturing as well as character design/concept art. 
+3. Level assembly, putting together the final steps before polishing.
+4. Ironing out anything that still needs polish. 
+
+All throughout, there will be testing as well as time put towards documentation of the game.
+
+## Budget
+
+If this were a project undertaken by a more independent game studio, we anticipate that with a 10,000 dollar salary per employee per month with a team of four, that would necessitate 40,000 dollars per month for each member of the team. Over the span of roughly three months, that is 120,000 on the salary of each employee alone. Combined with other expenses and we projected a required budget of up to 200,000 dollars for the game's tutorial and level alone.
