@@ -5,7 +5,7 @@
 * **Rating:** Everyone
 * **Target Market:** People interested in the firefighting profession and with the time to play games, generally those in their 20s. 
 
-# Market Analysis
+## Market Analysis
 The minimum age to be a proper firefighter is [18 years old](https://www.firerescue1.com/firefighter-training/articles/11-requirements-to-become-a-firefighter-FO0ZZpNdggP1GAmq/), with a driver's license required. They also require a high school diploma or GED, and may require more qualifications beyond that such as an EMT certification or a paramedic's license for certain departments and attend an academy to train themselves to become a firefighter after passing an exam and a mental evaluation.
 
 Therefore, we can anticipate that our target market and the majority of our playerbase will be within this age range, being late teens to people in their 20s. Sometimes, the age limit may be [higher](https://firefighterinsider.com/what-is-the-age-limit-to-become-a-firefighter/) (with requirements more lax in volunteer fire departments as opposed to career) and more firefighters are on the older side - but we intend our game to be marketed towards prospective firefighters as opposed to experienced ones. For instance, junior firefighters can be as [https://firefighterinsider.com/what-is-the-age-limit-to-become-a-firefighter/](young as 14) and such programs are intended to train those interested in the profession who are still under 18.
@@ -14,18 +14,62 @@ The source for the following statistics can be found [here](https://firefighteri
 
 There are not a lot of career firefighters, roughly 142,000 are currently employed in the United States alone, and on average they approach 40 in terms of age. The majority of firefighters are men, and one thing noted in our discussion is that [men suffer from color blindness with a considerably higher margin than women](https://enchroma.com/blogs/beyond-color/can-women-be-color-blind), thus a color palette with high contrast in mind is paramount.
 
+### Risk Analysis
+
+Strengths: As all of our team is proficient with front-end work such as modeling and art, much effort can be put into making the game aesthetically pleasing, putting work into the UI, the character designs, models, and textures. 
+
+Weaknesses: As much of the team specializes in front-end, there will be a shortcoming in terms of the game's potential on the back-end side. The team is also small with only four people, with a short turnaround to create a working game, and there are limited resources and budget.
+
+Opportunities: Firefighting games are niche and there are few to go around - let alone ones with VR in mind. Not only could this be used for recruiting prospective firefighters it can get a more casual audience interested in the career.
+
+Threats: Members of our team can get sick and there will always be hardware and software issues to keep in mind. Some of our team lacks a VR headset to test the game with at home.
+
 ## High Concept
-### Simulation Vision 
+### Game Vision 
+
+We aim to make a simulation for those interested in the firefighting career, creating an experience that allows them to peer through the eyes of a firefighter and experience what it is like to be one while at the same time providing this from the comfort of the player's own home.
+
 ### X-statement
 
-# Game Features
-## Unique Selling Point
-## Other Key Features
+In this virtual reality simulation, players are able to experience close-to-reality duties that real firefighters undertake in their line of work. Fight fire, through the eyes of the professionals themselves. 
 
-# Platform requirements
+# Game Features
+## Unique Selling Points and Key Features
+
+* A virtual reality experience of the firefighter's line of work - more personal, and immersive.
+* Real world simulation
+* High-definition graphics
+
+# Platform requirements and Tools
+
+Requirements:
+* VR Headset
+* Computer
+
+Specific Tools:
+* Unity
+* Blender/3DS Max
+* Visual Studio
+* Substance Painter
+* Itch.io
+* GitHub
  
-# Simulation Objectives / Learning Outcomes
+# Simulation Objectives / Gameplay
 
 # Simulation Synopsis (Premise)
 ## Story setting
+
+The story is in a contemporary setting, starting on the menu at the player's home before then moving to the training grounds of a firefighter. 
+
 ## Player’s Role
+
+You play the role of a fresh recruit who has made strides to join the firefighting force after seeing an ad.
+
+# Project Summary
+## Game Team
+* Andrew Nguyen: Concept Artist, Modeler
+* Betzaida Ortiz Rivas: Particle Artist, Modeler
+* Ryan Circelli: Programmer, Modeler
+* Kami Jurenka: Artist, Modeler
+
+## Production Schedule
