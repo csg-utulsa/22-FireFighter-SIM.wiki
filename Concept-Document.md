@@ -54,9 +54,18 @@ Specific Tools:
 * Itch.io
 * GitHub
  
-# Simulation Objectives / Gameplay
+# Game Objectives / Gameplay
+The player is expected to fulfill obligations of a firefighter both in training and out:
+* Rescue people both civilian and downed firefighters.
+* Navigate through blind mazes.
+* Putting out fires.
+* Traveling through indirect avenues, such as ladders, vents, and through ceilings.
+* Breaching doors.
+* VR gameplay
 
-# Simulation Synopsis (Premise)
+The player is also expected to fulfill these objectives under a time limit.
+
+# Game Synopsis (Premise)
 ## Story setting
 
 The story is in a contemporary setting, starting on the menu at the player's home before then moving to the training grounds of a firefighter. 
