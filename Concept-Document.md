@@ -10,7 +10,7 @@ The minimum age to be a proper firefighter is [18 years old](https://www.fireres
 
 Therefore, we can anticipate that our target market and the majority of our playerbase will be within this age range, being late teens to people in their 20s. Sometimes, the age limit may be [higher](https://firefighterinsider.com/what-is-the-age-limit-to-become-a-firefighter/) (with requirements more lax in volunteer fire departments as opposed to career) and more firefighters are on the older side - but we intend our game to be marketed towards prospective firefighters as opposed to experienced ones. For instance, junior firefighters can be as [young as 14](https://firefighterinsider.com/what-is-the-age-limit-to-become-a-firefighter/) and such programs are intended to train those interested in the profession who are still under 18.
 
-The source for the following statistics can be found [here](https://firefighterinsider.com/what-is-the-age-limit-to-become-a-firefighter/).
+The source for the following statistics can be found [here](https://www.zippia.com/fireman-jobs/demographics/).
 
 There are not a lot of career firefighters, roughly 142,000 are currently employed in the United States alone, and on average they approach 40 in terms of age. The majority of firefighters are men, and one thing noted in our discussion is that [men suffer from color blindness with a considerably higher margin than women](https://enchroma.com/blogs/beyond-color/can-women-be-color-blind), thus a color palette with high contrast in mind is paramount.
 
