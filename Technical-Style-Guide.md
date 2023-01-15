@@ -19,7 +19,9 @@
 * Be sure to enter the asset and a description of it in the Art Style Guide Document
 ## 3D Models
 * All models should be in a *.fbx format with the name clearly defining what the model is
+* Models and texture folders should be located in Assets>ModelAssets
 * Any textures associated with the object should be kept in a folder of the same name as the object's
 * Textures should then be added to a material, which will be stored in the same folder
 * Be sure to enter the asset and a description of it in the Art Style Guide Document
+* After models have been imported, create a prefab of the object which can be saved in the prefab folder. 
 
