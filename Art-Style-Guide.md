@@ -3,6 +3,7 @@ The style of the game should follow the guidelines set forth in this document. A
 ## Research References
 Real Heroes: Firefight HD - [https://store.steampowered.com/app/1333700/Real_Heroes_Firefighter_HD/](https://store.steampowered.com/app/1333700/Real_Heroes_Firefighter_HD/)
 ![Real Heroes](https://cdn.akamai.steamstatic.com/steam/apps/1333700/capsule_616x353.jpg?t=1654477205)
+
 [Only the Brave](https://www.imdb.com/title/tt3829920/)
 
 # Main Characters
