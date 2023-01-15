@@ -1,7 +1,9 @@
 # Style Overview
-The style of the game should follow the guidelines set forth in this document. As the game is meant to put the player into a real firefighting situation the graphics and other visual aspects should aspire to be as true to life as possible. However, the game is still meant to simulate training so some aspects can seem less realistic ie. the downed firefighter to save is a dummy rather than a realistic humanoid model. The game should have serious tone as it guides the player through the various training exercises into a final training simulation. 
+The style of the game should follow the guidelines set forth in this document. As the game is meant to put the player into a real firefighting situation the graphics and other visual aspects should aspire to be as true to life as possible. However, the game is still meant to simulate training so some aspects can seem less realistic ie. the downed firefighter to save is a dummy rather than a realistic humanoid model. The game should have a serious tone as it guides the player through the various training exercises into a final training simulation. 
 ## Research References
-_Provide examples of style/tone in various media and Cite all sources_
+Real Heroes: Firefight HD - [https://store.steampowered.com/app/1333700/Real_Heroes_Firefighter_HD/](https://store.steampowered.com/app/1333700/Real_Heroes_Firefighter_HD/)
+![Real Heroes](https://cdn.akamai.steamstatic.com/steam/apps/1333700/capsule_616x353.jpg?t=1654477205)
+[Only the Brave](https://www.imdb.com/title/tt3829920/)
 
 # Main Characters
 ## Player character
@@ -13,6 +15,7 @@ The player is a new recruit to the firefighting program and is learning the basi
 ## Visual Target
 ## Mood boards
 Canva Link: https://www.canva.com/design/DAFMCN2F414/DyWLviA8iTpbxRPqH_ulrw/edit?utm_content=DAFMCN2F414&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
+Mood Board: 
 ## Environment Locations
 # Environment Asset List
 | Item  | File Name | Use | Description | Visual Description | Scale | Credit |
@@ -38,6 +41,7 @@ Canva Link: https://www.canva.com/design/DAFMCN2F414/DyWLviA8iTpbxRPqH_ulrw/edit
 |:-----:|:---------:|-----|-------------|--------|
 | Pass fx| pass-alarm.mp3 | Attached to firefighter | Pass alarm beeping | https://freesound.org/people/IndianaParkWars/sounds/368563/| 
 | Fire Engine Siren | |||||
+|Voice Lines|
 
 # UX Design
 ## Overview of UX Design
