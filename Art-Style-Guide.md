@@ -1,11 +1,13 @@
 # Style Overview
-_Define the style/tone of the game_
+    The style of the game should follow the guidelines set forth in this document. As the game is meant to put the player into a real firefighting situation the graphics and other visual aspects should aspire to be as true to life as possible. However, the game is still meant to simulate training so some aspects can seem less realistic ie. the downed firefighter to save is a dummy rather than a realistic humanoid model. The game should have serious tone as it guides the player through the various training exercises into a final training simulation. 
 ## Research References
 _Provide examples of style/tone in various media and Cite all sources_
 
 # Main Characters
 ## Player character
+The player is a new recruit to the firefighting program and is learning the basics before attempting their first practice scenario. 
 ## Non-Player character(s)
+
 
 # Environments
 ## Visual Target
@@ -27,12 +29,15 @@ Canva Link: https://www.canva.com/design/DAFMCN2F414/DyWLviA8iTpbxRPqH_ulrw/edit
 | Wood Pallet | WoodPallet.obj | Prop | Prop to populate scene | Wooden pallet prop | 1 | Samantha
 | Shipping Container | ShippingContainer.obj | Prop | Low poly prop to populate outside scene | Large red shipping container | 1 | Samantha
 | Ladder | Ladder.obj | Prop | Wooden ladder to populate scene | simple wooden ladder | 1 | Samantha
+| Breachable Window| | | | | | 
+
 
 
 #Sound Assets
 | Item  | File Name | Use | Description |  Credit |
 |:-----:|:---------:|-----|-------------|--------|
 | Pass fx| pass-alarm.mp3 | Attached to firefighter | Pass alarm beeping | https://freesound.org/people/IndianaParkWars/sounds/368563/| 
+| Fire Engine Siren | |||||
 
 # UX Design
 ## Overview of UX Design
