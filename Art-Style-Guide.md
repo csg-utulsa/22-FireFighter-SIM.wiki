@@ -15,11 +15,17 @@ The player is a new recruit to the firefighting program and is learning the basi
 ## Final Evaluation Storyboards
 
 ![image_123927839 (1)](https://user-images.githubusercontent.com/55815552/212567668-770c1189-fd18-4729-84db-40ae812838c0.JPG)
-* 
+
 ![image_123927839](https://user-images.githubusercontent.com/55815552/212567677-386d7ade-8637-4d4e-9f55-6ed55bcd12a3.JPG)
 
 ![image_123927839 (2)](https://user-images.githubusercontent.com/55815552/212567681-641df242-0fa9-4d5c-98a4-d4e05f2b218d.JPG)
 
+### Voice Lines from the person leading the player through simulations 
+* "Now that you have completed your training exercise, you are ready for your first training simulated scenario."
+* "There is a downed firefighter on the third floor of the training building, The main entrance is blocked by the flames, so you'll have to use the ladder to access the fire escape."
+* "Once you reach the thrid floor you'll be met by a window that you'll have to breach in order to enter the building."
+* "After successfully breaching the window, the visibility inside the building will be low. You will have to feel for your surroundings to find your way around. The exercise is completed once you find the firefighter."
+* "You'll have three minutes to complete the exercise. Good luck." 
 
 # Environments
 
