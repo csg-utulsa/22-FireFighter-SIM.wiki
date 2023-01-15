@@ -1,5 +1,5 @@
 # Style Overview
-    The style of the game should follow the guidelines set forth in this document. As the game is meant to put the player into a real firefighting situation the graphics and other visual aspects should aspire to be as true to life as possible. However, the game is still meant to simulate training so some aspects can seem less realistic ie. the downed firefighter to save is a dummy rather than a realistic humanoid model. The game should have serious tone as it guides the player through the various training exercises into a final training simulation. 
+The style of the game should follow the guidelines set forth in this document. As the game is meant to put the player into a real firefighting situation the graphics and other visual aspects should aspire to be as true to life as possible. However, the game is still meant to simulate training so some aspects can seem less realistic ie. the downed firefighter to save is a dummy rather than a realistic humanoid model. The game should have serious tone as it guides the player through the various training exercises into a final training simulation. 
 ## Research References
 _Provide examples of style/tone in various media and Cite all sources_
 
