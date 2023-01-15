@@ -31,7 +31,7 @@ The player will be taken to a training facility from the main menu where they wi
 ### Voice Lines from the person leading the player through simulations 
 * "Now that you have completed your training exercise, you are ready for your first training simulated scenario."
 * "There is a downed firefighter on the third floor of the training building, The main entrance is blocked by the flames, so you'll have to use the ladder to access the fire escape."
-* "Once you reach the thrid floor you'll be met by a window that you'll have to breach in order to enter the building."
+* "Once you reach the third floor you'll be met by a window that you'll have to breach in order to enter the building."
 * "After successfully breaching the window, the visibility inside the building will be low. You will have to feel for your surroundings to find your way around. The exercise is completed once you find the firefighter."
 * "You'll have three minutes to complete the exercise. Good luck." 
 
@@ -40,6 +40,7 @@ The player will be taken to a training facility from the main menu where they wi
 ## Visual Target
 ## Mood boards
 Canva Link: https://www.canva.com/design/DAFMCN2F414/DyWLviA8iTpbxRPqH_ulrw/edit?utm_content=DAFMCN2F414&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
+
 Second Mood board: https://www.canva.com/design/DAFXZIEwqCU/UQ-jjxRKm_ANQNG8Ba-8fg/edit?utm_content=DAFXZIEwqCU&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
 
 ## Environment Locations
@@ -48,7 +49,7 @@ Second Mood board: https://www.canva.com/design/DAFXZIEwqCU/UQ-jjxRKm_ANQNG8Ba-8
 |:-----:|:---------:|-----|-------------|--------------------|-------|--------|
 | Cone  | Cone.fbx  | Prop   |   Trffic Cone          |       Orange traffic cone with white stripes             |   1    |     Ryan   |
 |   Fan    |     Fan.fbx      |  Prop   |      Red Fan       |         Red colorerd box fan           |    1   |    Ryan    |
-|   Firefighter    |     FireFighter.fbx      |  Prop/NPC   |      Firefighter       |        Firefighter with suit and hat/helme   |    1   |     Ryan |
+|   Firefighter    |     FireFighter.fbx      |  Prop/NPC   |      Firefighter       |        Firefighter with suit and hat/helmet   |    1   |     Ryan |
 |    Hose   |     hose.fbx      |  Prop   | Firefighting hose    | Rolled up hose       |   1    |    Betzaida    |
 | Breach Pole| BreachPole.fbx|Prop|Hole for poking the fire|Pole with spiked end and hook|1| Ryan|
 |Fire Drill Tower| Drill Tower 2.0 | Structure for practicing exercises| Building | 6 Story Brick Building | 1 | Kami
