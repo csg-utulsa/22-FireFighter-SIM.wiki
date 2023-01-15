@@ -9,7 +9,7 @@ Real Heroes: Firefight HD - [https://store.steampowered.com/app/1333700/Real_Her
 # Main Characters
 ## Player character
 * To keep the player relatable with our targeted demographic, the player will be a perspective firefighter who is going through preliminary training. They are in their early-to-mid 20s and have just signed up after seeing an ad at the local fire station that volunteers were needed. 
-* The player will be taken to a training facility from the main menu where they will go through four training scenarios. 
+* The player will be taken to a training facility from the main menu where they will go through four training scenarios:
 1. Learning to climb a ladder
 2. Learning to breach a window or door
 3. Learning to navigate in low visibility by following the walls
