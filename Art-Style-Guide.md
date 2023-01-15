@@ -40,7 +40,8 @@ The player will be taken to a training facility from the main menu where they wi
 ## Visual Target
 ## Mood boards
 Canva Link: https://www.canva.com/design/DAFMCN2F414/DyWLviA8iTpbxRPqH_ulrw/edit?utm_content=DAFMCN2F414&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
-Mood Board: 
+Second Mood board: https://www.canva.com/design/DAFXZIEwqCU/UQ-jjxRKm_ANQNG8Ba-8fg/edit?utm_content=DAFXZIEwqCU&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
+
 ## Environment Locations
 # Environment Asset List
 | Item  | File Name | Use | Description | Visual Description | Scale | Credit |
