@@ -18,6 +18,13 @@ The player will be taken to a training facility from the main menu where they wi
 
 
 ## Non-Player character(s)
+### Fire Station Captain
+To be realistic as a senior and experienced firefighter, this NPC will be portrayed as older and in their full uniform. Their dialogue will be direct and command authority in a similar way that one would when giving important instructions.
+
+The Fire Station Captain will instruct the user in their first training module and offer the most direct vehicle of exposition to set the scene.
+
+### Toes - Fire Station Dog
+To offer a level of comfort to the user, the dalmatian named Toes will follow alongside the user during these drills and act as a visual anchor through the levels. 
 
 # Storyboards
 ## Final Evaluation Storyboards
@@ -36,6 +43,7 @@ The player will be taken to a training facility from the main menu where they wi
 * "You'll have three minutes to complete the exercise. Good luck." 
 
 # Environments
+The drill environment will be a mostly brick building with dark red colored walls with white ceilings. The building will be a few stories tall with a few rooms/areas to hold the drills. In the interior of the building there will be game assets such as crates, barrels, wooden palettes, etc. to visually differentiate between rooms. There will also be fire and smoke particle effects to obscure the vision of the user and simulate some of the overwhelming stimuli of being in a real house fire.
 
 ## Visual Target
 ## Mood boards
