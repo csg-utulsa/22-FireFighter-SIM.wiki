@@ -99,6 +99,9 @@ Second Mood board: https://www.canva.com/design/DAFXZIEwqCU/UQ-jjxRKm_ANQNG8Ba-8
 |       |             |     |             |                    |        |
 
 # Branding
-## Official Logo 
+## Official Logo
+Current (concept) placeholder logo
+
+![](https://cdn.discordapp.com/attachments/1062860274643767346/1064761983544602624/image.png)
 ## Front
 ## Color palette
