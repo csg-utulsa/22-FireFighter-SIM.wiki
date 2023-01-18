@@ -1,10 +1,13 @@
 # Style Overview
 The style of the game should follow the guidelines set forth in this document. As the game is meant to put the player into a real firefighting situation the graphics and other visual aspects should aspire to be as true to life as possible. However, the game is still meant to simulate training so some aspects can seem less realistic ie. the downed firefighter to save is a dummy rather than a realistic humanoid model. The game should have a serious tone as it guides the player through the various training exercises into a final training simulation. 
+
 ## Research References
 Real Heroes: Firefight HD - [https://store.steampowered.com/app/1333700/Real_Heroes_Firefighter_HD/](https://store.steampowered.com/app/1333700/Real_Heroes_Firefighter_HD/)
 ![Real Heroes](https://cdn.akamai.steamstatic.com/steam/apps/1333700/capsule_616x353.jpg?t=1654477205)
 
 [Only the Brave](https://www.imdb.com/title/tt3829920/)
+
+[Firefighter Simulator: The Squad](https://store.steampowered.com/app/420560/Firefighting_Simulator__The_Squad/)
 
 # Main Characters
 ## Player character
@@ -55,7 +58,7 @@ Second Mood board: https://www.canva.com/design/DAFXZIEwqCU/UQ-jjxRKm_ANQNG8Ba-8
 # Environment Asset List
 | Item  | File Name | Use | Description | Visual Description | Scale | Credit |
 |:-----:|:---------:|-----|-------------|--------------------|-------|--------|
-| Cone  | Cone.fbx  | Prop   |   Trffic Cone          |       Orange traffic cone with white stripes             |   1    |     Ryan   |
+| Cone  | Cone.fbx  | Prop   |   Traffic Cone          |       Orange traffic cone with white stripes             |   1    |     Ryan   |
 |   Fan    |     Fan.fbx      |  Prop   |      Red Fan       |         Red colorerd box fan           |    1   |    Ryan    |
 |   Firefighter    |     FireFighter.fbx      |  Prop/NPC   |      Firefighter       |        Firefighter with suit and hat/helmet   |    1   |     Ryan |
 |    Hose   |     hose.fbx      |  Prop   | Firefighting hose    | Rolled up hose       |   1    |    Betzaida    |
