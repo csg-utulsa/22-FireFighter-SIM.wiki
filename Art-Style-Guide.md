@@ -38,6 +38,18 @@ To offer a level of comfort to the user, the dalmatian named Toes will follow al
 
 ![image_123927839 (2)](https://user-images.githubusercontent.com/55815552/212567681-641df242-0fa9-4d5c-98a4-d4e05f2b218d.JPG)
 
+## Breaching Door Storyboards
+
+![](https://cdn.discordapp.com/attachments/1062860274643767346/1065689837966983249/BreachingDoor.png)
+
+## Ladder Climbing and Venting Ceiling
+
+![](https://cdn.discordapp.com/attachments/1062860274643767346/1065739791590764625/Ladder_Climb.png)
+
+## Blind Maze Storyboards
+
+![](https://cdn.discordapp.com/attachments/1062860274643767346/1065816903999836230/blind_maze_storyboard.jpg)
+
 ### Voice Lines from the person leading the player through simulations 
 * "Now that you have completed your training exercise, you are ready for your first training simulated scenario."
 * "There is a downed firefighter on the third floor of the training building, The main entrance is blocked by the flames, so you'll have to use the ladder to access the fire escape."
