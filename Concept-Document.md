@@ -78,7 +78,6 @@ You play the role of a fresh recruit who has made strides to join the firefighti
 * [Andrew Nguyen](https://github.com/Barking-Owl): Concept Artist, Modeler
 * [Betzaida Ortiz Rivas](https://github.com/beo8538): VFX/Particle Artist, Modeler
 * [Ryan Circelli](https://github.com/rhino2199): Programmer, Modeler
-* [Kami Jurenka](https://github.com/kjjurenka): Artist, Modeler
 
 ## Production Schedule
 We are developing this game over the span of 10 weeks. After finishing the concept document, by the end of this month we will also finish an art style guide as well as a storyboard to help get a sense of the final game. Over the next few months, we have planned out these steps before the release of the final game:
